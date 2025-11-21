@@ -1,0 +1,135 @@
+*{
+   margin:0;
+   padding:0;
+   box-sizing: border-box;
+
+}
+
+header{
+    width: 100%;
+   background-color: #dad621;
+    display: flex; //ATIVA AS CAIXAS FLEXÍVEIS.
+    justify-content: flex-start;// É O PADRÃO . OS ITENS SÃO POSTOS NO COMEÇO DO EIXO PRINCIPAL
+    justify-content: flex-end;// os itens são postos no final do eixo principal
+    justify-content: center;//os itens são postos no meio do eixo principal
+    justify-content: space-around;//O primeiro espaço vazio e o último são iguais.
+    justify-content: space-evenly;//O mesmo espaçamento entre os itens
+    justify-content: space-between;//O primeiro item fica no começo do eixo e o último item fica no final do eixo.
+    height: 20vh;
+    align-items:flex-start;//os itens são postos no começo do eixo Y(Vertical)
+    align-items: flex-end;//os itens são postos no final do eixo Y(vertical)
+    align-items: center;//os itens são postos no meio do y
+
+
+
+    h1{
+    border: solid red;
+}
+nav{
+   border: solid green;
+    display: flex;
+   justify-content: space-evenly;
+   width: 50%;
+
+
+}
+ text-decoration: none;
+  font-size: 1.5rem;
+  color: red;
+}
+
+.produtosDisponiveis {
+  background-color: rgb(203, 244, 230);
+  height: 85vh;
+  display: flex;
+  justify-content: space-evenly;
+  justify-content: space-between;
+  justify-content: space-around;
+  align-items: flex-end;
+  align-items: flex-start;
+  align-items: center;
+}
+.produtosDisponiveis article {
+  border: solid red;
+  width: 20%;
+  height: 60vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+.produtosDisponiveis article img {
+  width: 100%;
+  height: 30vh;
+  border: solid;
+}
+.produtosDisponiveis article button {
+  width: 45%;
+  height: 5vh;
+  cursor: pointer;
+  margin-bottom: 1rem;
+  background-color: #16a34a;
+  color: #ffffff;
+  font-weight: 900;
+  border-radius: 15px;
+  font-size: 1.2rem;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media(max-width: 500px){
+
+header{
+    display:flex;
+    flex-direction: column;
+    height: 20vh;
+
+
+}
+.caixaLogo{
+   border:solid;
+   width:70% ;
+
+
+}
+nav{
+
+  border:solid;
+  width: 100%;
+
+  a{
+    font-size: 1rem;
+}
+
+.btnVerdeHeader{
+   font-size:1rem;
+
+}
+
+}
+
+}
